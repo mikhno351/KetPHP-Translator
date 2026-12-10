@@ -11,7 +11,7 @@ interface TranslatorInterface
 
     public function getLocale(): string;
 
-    public function translate(string $key, array $params = [], ?string $default = null, bool $html = false): string;
+    public function translate(string $key, array $params = [], ?string $default = null, bool $html = false, bool $plural = false): string;
 
     public function translations(): array;
 }
