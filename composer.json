@@ -1,6 +1,6 @@
 {
   "name": "ket-php/translator",
-  "description": "Simple PHP translator",
+  "description": "A translation library for PHP applications. It supports multiple translation file formats, locale fallbacks, named placeholders, and locale-aware inline pluralization.",
   "keywords": [
     "php",
     "locale",
