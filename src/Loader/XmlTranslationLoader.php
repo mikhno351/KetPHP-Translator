@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace KetPHP\Translator\Loader;
 
-use InvalidArgumentException;
 use KetPHP\Translator\Exception\IOException;
 use KetPHP\Translator\Exception\LoaderParseException;
 use KetPHP\Translator\Exception\LoaderUnavailableException;
