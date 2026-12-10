@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <translations xmlns="$LOCAL_SCHEMA$">
-    <translation key="key.message">Message</translation>
+    <translation key="key.message">You have new message</translation>
+    <translation key="key.message_count">You have {count} new messages</translation>
+    <translation key="key.message_plural">You have {count} new message[count:[one:|other:s]]</translation>
 </translations>
